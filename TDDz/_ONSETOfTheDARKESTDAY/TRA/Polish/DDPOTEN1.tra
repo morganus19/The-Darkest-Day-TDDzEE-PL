@@ -7,7 +7,7 @@
 @6  = ~Ach tak, mój pos³aniec. Zatem <CHARNAME> to ty. S³ysza³em o twoich dokonaniach i chcia³bym ciê prosiæ o przys³ugê.~
 @7  = ~Dobra, dobra, mo¿esz przejœæ do rzeczy. O jak¹ przys³ugê chodzi?~
 @8  = ~Nie, nie mam zamiaru wyœwiadczaæ ju¿ ¿adnych przys³ug.~
-@9  = ~Widzisz, Zakapturzeni Czarodzieje nie lubi¹, gdy ktoœ -w tym przypadku ja – opuszcza ich szeregi, by realizowaæ w³asne cele. Uwa¿aj¹ to za zdradê.~
+@9  = ~Widzisz, Zakapturzeni Czarodzieje nie lubi¹, gdy ktoœ – w tym przypadku ja – opuszcza ich szeregi, by realizowaæ w³asne cele. Uwa¿aj¹ to za zdradê.~
 @10 = ~Wynajêli licznych najemników, by mnie wytropili i zabili. Dlatego na³o¿y³em na tê gospodê zaklêcia ochronne.~
 @11 = ~Ze wzglêdu na naturê tego zaklêcia, ¿adna osoba przebywaj¹ca w gospodzie w chwili jego rzucenia, nie mo¿e jej opuœciæ, nie doznawszy œmiertelnego pora¿enia. I tu wkraczasz ty.~
 @12 = ~Proszê, byœ opuœci³ gospodê i schwyta³ lub zabi³ dybi¹cych na mnie najemników. Wiem, ¿e nie mog¹ byæ daleko, choæ jeszcze nie odkryli, na czym polega sekret tego jeziora.~ ~Proszê, byœ opuœci³a gospodê i schwyta³a lub zabi³a dybi¹cych na mnie najemników. Wiem, ¿e nie mog¹ byæ daleko, choæ jeszcze nie odkryli, na czym polega sekret tego jeziora.~
@@ -57,4 +57,3 @@
 @56 = ~Doceniam twój wk³ad, <CHARNAME>, mam u ciebie d³ug wdziêcznoœci. Oto nagroda, o któr¹ pyta³eœ.~ ~Doceniam twój wk³ad, <CHARNAME>, mam u ciebie d³ug wdziêcznoœci. Oto nagroda, o któr¹ pyta³aœ.~
 @57 = ~Ach, <CHARNAME>, wykona³eœ niesamowit¹ robotê. Proszê, oto zas³u¿ona nagroda.~ ~Ach, <CHARNAME>, wykona³aœ niesamowit¹ robotê. Proszê, oto zas³u¿ona nagroda.~
 @58 = ~Cudownie! Spisa³eœ siê na medal, <CHARNAME>. Pozwól, ¿e zdejmê z gospody zabezpieczenia.~ ~Cudownie! Spisa³aœ siê na medal, <CHARNAME>. Pozwól, ¿e zdejmê z gospody zabezpieczenia.~
-
